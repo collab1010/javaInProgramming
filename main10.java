@@ -30,13 +30,16 @@ class Main {
         );
 
         double a, b, c;
-        System.out.print("Ender the length of side A: ");
+        System.out.print("Enter the length of side A: ");
         a = scanner.nextDouble();
-        System.out.print("Ender the length of side B: ");
+        System.out.print("Enter the length of side B: ");
         b = scanner.nextDouble();
-        System.out.println(
-                a+ "\n" +
-                b+ "\n" );
+
+        System.out.println(a + "\n" + b);
+
+        c = Math.sqrt(Math.pow(a, 2) + Math.pow(b, 2));
+        System.out.println("The hypotenuse (side c) is: " + c + " cm");
+
         scanner.close();
     }
 }
